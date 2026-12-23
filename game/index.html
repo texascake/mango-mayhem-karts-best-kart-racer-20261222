@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mango Mayhem Karts — power-slide kart racer</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0d1620; }
+  body { display: grid; place-items: center; }
+  #game { display: block; touch-action: none; cursor: pointer; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="480"
+  aria-label="Mango Mayhem Karts: steer with arrow keys or A and D, gas with up, brake with down, hold Shift and steer to power-slide for Tier 1 to 3 boosts, K uses the item from a question crate. Mouse hold-buttons mirror every key."></canvas>
+<p id="status" role="status" aria-live="polite">Mango Mayhem Karts. Pick a track with keys 1 to 4, Enter to race, C for the 4-track cup.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
