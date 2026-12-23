@@ -11,6 +11,10 @@ import { buildDossier, DossierError, type DossierCaps } from './vendor/makefun-g
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
+// Copy first, dossier second: buildDossier reads the game and screenshots back
+// out of the output directory, so both trees must already be in place before it
+// runs. Screenshots are optional on disk (the gate enforces the 3-4 image rule),
+// but game/ is not — a missing game tree should fail loudly here, not later.
 mkdirSync(out, { recursive: true });
 cpSync(join(here, 'game'), join(out, 'game'), { recursive: true });
 mkdirSync(join(out, 'screenshots'), { recursive: true });
