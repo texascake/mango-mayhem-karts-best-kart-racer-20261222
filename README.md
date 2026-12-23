@@ -1,5 +1,9 @@
 # 🥭 Mango Mayhem Karts
 
+[![make.fun · best-kart-racer-game-20261222-1600](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/texascake/mango-mayhem-karts-best-kart-racer-20261222/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/texascake/mango-mayhem-karts-best-kart-racer-20261222/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+
 A cartoon kart racer with power-slide turbo tiers, "?" item crates, collectible
 golden mangoes, boom crates, shortcuts and big-air ramps — 8 original animal
 drivers, 4 themed tracks, 3 laps each, and a 4-track Mango Cup.
